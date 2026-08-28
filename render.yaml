@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: dmbot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: LLM_KEYLESS
+        value: "true"
+      - key: OPENROUTER_MODEL
+        value: kilo-auto/small
+      - key: OPENROUTER_BASE_URL
+        value: https://api.kilo.ai/api/gateway

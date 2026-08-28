@@ -1,0 +1,16 @@
+{
+  "name": "dmbot",
+  "version": "1.0.0",
+  "description": "DMs-only Discord bot with free LLM chat + free image generation, deployable to Render free tier",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.3.1"
+  }
+}
