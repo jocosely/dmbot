@@ -1,0 +1,19 @@
+name: ask
+on:
+  repository_dispatch:
+    types: [ask]
+
+permissions:
+  contents: read
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run ask (LLM + reply)
+        run: node scripts/run-ask.mjs
+        env:
+          PAYLOAD: ${{ toJson(github.event.client_payload) }}

@@ -1,0 +1,10 @@
+name = "dmbot-doorbell"
+main = "index.js"
+compatibility_date = "2026-08-01"
+
+[vars]
+GH_REPO = "wafarqwafaf-gif/dmbot"
+IMAGE_SUFFIX = ""
+
+[observability]
+enabled = true
